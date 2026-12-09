@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0",
+  "repository": {
+    "name": "admin-difit",
+    "url": "https://github.com/mkokol-cc/admin-difit",
+    "visibility": "PUBLIC",
+    "type": "other",
+    "status": "activo/reciente",
+    "is_demo": false,
+    "created_at": "2026-02-12",
+    "last_activity": "2026-02-12",
+    "default_branch": "main"
+  },
+  "technical": {
+    "languages": [
+      "CSS",
+      "HTML",
+      "JavaScript",
+      "TypeScript"
+    ],
+    "frameworks": [
+      "Express.js (Node.js)",
+      "React",
+      "TypeScript"
+    ],
+    "libraries": [
+      "Tailwind CSS"
+    ],
+    "databases": [],
+    "architecture": [],
+    "integrations": [],
+    "infrastructure": [],
+    "testing_tools": [],
+    "capabilities": [
+      "Routing SPA"
+    ]
+  },
+  "functional": {
+    "domain": "gimnasio/fitness",
+    "main_objective": "Proyecto other en dominio gimnasio/fitness (objetivo inferido).",
+    "implemented_features": [
+      "Mecanismos de autenticación/autorización (indicios en código/config)",
+      "Manejo de archivos/uploads (indicio)"
+    ],
+    "partial_features": [
+      "Cobertura de tests automatizados",
+      "Pipeline CI/CD"
+    ],
+    "planned_features": []
+  },
+  "evaluation": {
+    "technical_complexity": 3,
+    "implementation_depth": 2,
+    "technical_quality": 4,
+    "professional_relevance": 4,
+    "portfolio_potential": 3,
+    "documentation_quality": 4,
+    "confidence": 8
+  },
+  "professional_profiles": [
+    "Software Developer (perfil a confirmar)"
+  ],
+  "limitations": [
+    "README ausente o mínimo: reduce contexto funcional declarativo.",
+    "No se detectaron pruebas automatizadas en los archivos inspeccionados.",
+    "No se observó configuración de CI/CD en los archivos inspeccionados."
+  ],
+  "analysis": {
+    "date": "2026-12-09",
+    "version": 1,
+    "completeness": "alta (cobertura amplia de archivos clave)",
+    "files_inspected": 70,
+    "files_total": 91
+  }
+}
